@@ -1,0 +1,32 @@
+Red Faction Guerrilla Re-Mars-tered | Co-op guest guide
+
+1. Use the same Steam game version as the host. Back up your save.
+   This is a development build. Normal play can write to your save.
+
+2. With the game closed, copy dinput8.dll and Update-Coop.bat into the folder
+   containing rfg.exe. If another mod already uses that filename, back it
+   up before replacing it. You don't need the host's save or config file.
+
+   For updates, close the game and double-click Update-Coop.bat. Everyone
+   should update before playing together. Keep your existing rfgcoop.ini.
+
+3. Ask the host for their IPv4 address. Use the address for your shared
+   VPN or LAN, or their public IPv4 address if they forwarded UDP 27015.
+   127.0.0.1 points back to your own PC.
+
+4. In Steam, right-click the game and open Properties > General.
+   In Launch Options, paste the following line, replacing HOST_IP with
+   the address from step 3. You can replace Guest with a one-word name.
+
+   -coop join=HOST_IP:27015 -coopname Guest
+
+5. Wait for the host to load their campaign. Start your game and load
+   your own save. Watch for the connection message.
+
+If the host set a co-op password, set the same password in the [coop]
+section of rfgcoop.ini beside rfg.exe. The file appears after first
+launch. Restart the game after editing it.
+
+To return to solo play, remove the co-op launch options and check
+that rfgcoop.ini has mode=off. To remove the mod, close the game and
+remove the supplied dinput8.dll. Restore any file you backed up.
