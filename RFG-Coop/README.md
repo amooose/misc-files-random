@@ -1,8 +1,18 @@
 # RFG Co-op for Red Faction Guerrilla Re-Mars-tered
 
+## Co-op 1.5 for friend testing
+
+[Download the 1.5 guest package](https://github.com/amooose/misc-files-random/raw/main/RFG-Coop/RFG-Coop-Guest-1.5.zip) for the DLL, updater and guest instructions. If you already have the updater, run it on every PC before playing together. Back up your save before joining.
+
+Version 1.5 adds Steam display names and teammate labels. Remove old `-coopname` options or use `-coopname Steam`. A custom name in `rfgcoop.ini` still works. Set `nameplates=0` under `[coop]` to hide labels locally.
+
+This development build also changes dialogue timing, House Arrest acceptance and mission vehicle selection. A busy vehicle model can still require another variant. The latest changes for mission retries and vehicle reservations need more live testing.
+
+## Install individual files
+
 Close the game and back up your save. Download the [co-op DLL](https://raw.githubusercontent.com/amooose/misc-files-random/main/RFG-Coop/dinput8.dll) and [Windows updater](https://raw.githubusercontent.com/amooose/misc-files-random/main/RFG-Coop/Update-Coop.bat). If the browser displays the script, save it as `Update-Coop.bat` with no `.txt` extension.
 
-Put both files beside `rfg.exe`. Back up any other mod already using `dinput8.dll` before installing. See [JOIN.txt](JOIN.txt) for guest setup. The host uses `-coop host -coopport 27015 -coopname Host` in Steam launch options. Default port is UDP 27015.
+Put both files beside `rfg.exe`. Back up any other mod already using `dinput8.dll` before installing. See [JOIN.txt](JOIN.txt) for guest setup. The host uses `-coop host -coopport 27015` in Steam launch options. Default port is UDP 27015.
 
 ## Update
 

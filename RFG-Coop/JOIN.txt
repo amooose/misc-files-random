@@ -16,9 +16,15 @@ Red Faction Guerrilla Re-Mars-tered | Co-op guest guide
 
 4. In Steam, right-click the game and open Properties > General.
    In Launch Options, paste the following line, replacing HOST_IP with
-   the address from step 3. You can replace Guest with a one-word name.
+   the address from step 3.
 
-   -coop join=HOST_IP:27015 -coopname Guest
+   -coop join=HOST_IP:27015
+
+   The mod uses your Steam display name by default. Remove any old
+   -coopname Guest option. If you set a custom name in rfgcoop.ini,
+   use name=Steam to switch back. For a custom name with spaces,
+   append -coopname "Red Team" to the launch options.
+   Set nameplates=0 under [coop] to hide teammate names on your PC.
 
 5. Wait for the host to load their campaign. Start your game and load
    your own save. Watch for the connection message.
