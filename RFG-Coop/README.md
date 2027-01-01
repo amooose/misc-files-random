@@ -1,8 +1,12 @@
 # RFG Co-op for Red Faction Guerrilla Re-Mars-tered
 
-## Co-op 1.5 for friend testing
+## Co-op 1.5.5 for friend testing
 
-[Download the 1.5 guest package](https://github.com/amooose/misc-files-random/raw/main/RFG-Coop/RFG-Coop-Guest-1.5.zip) for the DLL, updater and guest instructions. If you already have the updater, run it on every PC before playing together. Back up your save before joining.
+[Download the 1.5.5 guest package](https://github.com/amooose/misc-files-random/raw/main/RFG-Coop/RFG-Coop-Guest-1.5.5.zip) for the DLL, updater and guest instructions. If you already have the updater, run it on every PC before playing together. Back up your save before joining.
+
+Version 1.5.5 adds shared passenger seat reservations and checks for passengers who appear stuck outside a vehicle. Press E near a teammate's car or truck to board at up to 22 mph (36 km/h). If a passenger looks stuck, slow down for a couple of seconds to allow a seat correction. These changes still need in-game testing.
+
+The Handbook is temporarily disabled while teammates are connected because opening it could freeze the picture.
 
 Version 1.5 adds Steam display names and teammate labels. Remove old `-coopname` options or use `-coopname Steam`. A custom name in `rfgcoop.ini` still works. Set `nameplates=0` under `[coop]` to hide labels locally.
 
