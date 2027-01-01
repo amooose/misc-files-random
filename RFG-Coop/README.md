@@ -1,8 +1,10 @@
 # RFG Co-op for Red Faction Guerrilla Re-Mars-tered
 
-## Co-op 1.5.6 for friend testing
+## Co-op 1.5.7 for friend testing
 
-[Download the 1.5.6 guest package](https://github.com/amooose/misc-files-random/raw/main/RFG-Coop/RFG-Coop-Guest-1.5.6.zip) for the DLL, updater and guest instructions. If you already have the updater, run it on every PC before playing together. Back up your save before joining.
+[Download the 1.5.7 guest package](https://github.com/amooose/misc-files-random/raw/main/RFG-Coop/RFG-Coop-Guest-1.5.7.zip) for the DLL, updater and guest instructions. If you already have the updater, run it on every PC before playing together. Back up your save before joining.
+
+Version 1.5.7 improves how vehicles, NPCs and building damage sync when players regroup. It starts loading models on approach when space is available and reduces distant traffic updates. To test, drive 400–500 m away while a teammate damages a building, then return and compare the wreckage, vehicles and riders on both screens.
 
 Version 1.5.6 addresses a guest spawn issue seen in Parker. If the game suddenly sends a guest back to their original loading spot after they joined the host, the mod can try once to place them beside the host again. This still needs in-game testing.
 
