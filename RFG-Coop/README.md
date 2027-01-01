@@ -1,8 +1,10 @@
 # RFG Co-op for Red Faction Guerrilla Re-Mars-tered
 
-## Co-op 1.5.5 for friend testing
+## Co-op 1.5.6 for friend testing
 
-[Download the 1.5.5 guest package](https://github.com/amooose/misc-files-random/raw/main/RFG-Coop/RFG-Coop-Guest-1.5.5.zip) for the DLL, updater and guest instructions. If you already have the updater, run it on every PC before playing together. Back up your save before joining.
+[Download the 1.5.6 guest package](https://github.com/amooose/misc-files-random/raw/main/RFG-Coop/RFG-Coop-Guest-1.5.6.zip) for the DLL, updater and guest instructions. If you already have the updater, run it on every PC before playing together. Back up your save before joining.
+
+Version 1.5.6 addresses a guest spawn issue seen in Parker. If the game suddenly sends a guest back to their original loading spot after they joined the host, the mod can try once to place them beside the host again. This still needs in-game testing.
 
 Version 1.5.5 adds shared passenger seat reservations and checks for passengers who appear stuck outside a vehicle. Press E near a teammate's car or truck to board at up to 22 mph (36 km/h). If a passenger looks stuck, slow down for a couple of seconds to allow a seat correction. These changes still need in-game testing.
 
